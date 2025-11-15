@@ -7,6 +7,8 @@ export const colorThemes = {
   darkmatter: '',
   notebook: '',
   'clean-slate': '',
+  dracula: '',
+  claude: '',
 }
 
 export type ColorTheme = keyof typeof colorThemes
